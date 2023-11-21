@@ -1,1 +1,1 @@
-Welcome to the profile-scanner wiki!
+[Installation](installation)
