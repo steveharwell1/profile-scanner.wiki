@@ -1,1 +1,7 @@
-Welcome to the profile-scanner wiki!
+# Profile Scanner
+
+## Navigation
+- [Installation](installation)
+- Usage
+- Modification
+- Knowledge Base
