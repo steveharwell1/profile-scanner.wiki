@@ -2,6 +2,6 @@
 
 ## Navigation
 - [Installation](installation)
-- Usage
-- Modification
-- Knowledge Base
+- [Usage](usage)
+- [Modification](modification)
+- [Knowledge Base](knowledge-base)
