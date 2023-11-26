@@ -1,4 +1,6 @@
-## Installation
+# Installation
+
+## MacOS Installation for Coders
 - Install Visual Studio Code
 - Create a folder and open it in Visual Studio Code
 - Use the command `git clone https://github.com/steveharwell1/profile-scanner.git .` don't forget the dot at the end. It will prevent and extra folder from being created.
