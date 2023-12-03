@@ -21,7 +21,7 @@
 - Use the command `git clone https://github.com/steveharwell1/profile-scanner.git .` don't forget the dot at the end. It will prevent an extra folder from being created.
 - Create a new environment on the command line.
 	- Open the command line in VS Code ``ctrl + ` `` that character is a lowercase tilde
-	- Enter the command `python3 -m venv venv` and hit `return` to execute the command
+	- Enter the command `python -m venv venv` and hit `return` to execute the command
 	- Start the environment with `source venv/bin/activate` and hit `return`
 		- You should see the text `(venv)` appear at the beginning of the command line.
 	- Install the dependencies with `pip install -r requirements.txt` and hit `return`
